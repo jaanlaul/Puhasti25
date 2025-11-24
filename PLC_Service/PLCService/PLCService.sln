@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PLCService", "PLCService.csproj", "{C619A34B-5CA5-4AFC-BD39-77B9557637CF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C619A34B-5CA5-4AFC-BD39-77B9557637CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C619A34B-5CA5-4AFC-BD39-77B9557637CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C619A34B-5CA5-4AFC-BD39-77B9557637CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C619A34B-5CA5-4AFC-BD39-77B9557637CF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E7D43D0D-D966-484E-ABE6-26F480C13356}
+	EndGlobalSection
+EndGlobal

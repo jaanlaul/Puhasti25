@@ -1,0 +1,256 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{7952FB8D-5C1A-469B-A28E-0DA23E003ABE}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Puhasti</RootNamespace>
+    <AssemblyName>Puhasti</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>C:\TEMP\Puhasti\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>6</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>0</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup />
+  <PropertyGroup>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>193C1D37EDB1E4FE93B42B83FCAB3DE70CF21374</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>AtriaKatlamaja GUI_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AGauge, Version=2.0.2.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\AGauge_V2.2.0.2\lib\AGauge.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.12.0.1\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Alarm.cs" />
+    <Compile Include="Alarmid.cs" />
+    <Compile Include="AlarmiRidaSMS.cs" />
+    <Compile Include="ControlAlarmiRida.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ControlAlarmiRida.Designer.cs">
+      <DependentUpon>ControlAlarmiRida.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Elements\Element.cs" />
+    <Compile Include="Elements\ElementLoendurAI.cs" />
+    <Compile Include="Elements\ElementAI.cs" />
+    <Compile Include="Elements\ElementButton.cs" />
+    <Compile Include="Elements\ElementCustomAI.cs" />
+    <Compile Include="Elements\ElementDisabledMootor.cs" />
+    <Compile Include="Elements\ElementGraafik.cs" />
+    <Compile Include="Elements\ElementGrupp.cs" />
+    <Compile Include="Elements\ElementLabel.cs" />
+    <Compile Include="Elements\ElementLogAI.cs" />
+    <Compile Include="Elements\ElementMahutiNivoo.cs" />
+    <Compile Include="Elements\ElementCustomMootor.cs" />
+    <Compile Include="Elements\ElementMootor.cs" />
+    <Compile Include="Elements\ElementCustomOnOffPilt.cs" />
+    <Compile Include="Elements\ElementCustomOnOffText.cs" />
+    <Compile Include="Elements\ElementOnOffTextDelegate.cs" />
+    <Compile Include="Elements\ElementOnOffText.cs" />
+    <Compile Include="Elements\ElementParam.cs" />
+    <Compile Include="Elements\ElementOnOffPilt.cs" />
+    <Compile Include="Elements\ElementPilt.cs" />
+    <Compile Include="Elements\ElementPöördklapp.cs" />
+    <Compile Include="Elements\ElementSagedusmuundur.cs" />
+    <Compile Include="Elements\ElementCustomValue.cs" />
+    <Compile Include="Elements\ElementResetButton.cs" />
+    <Compile Include="Elements\ElementSmallValue.cs" />
+    <Compile Include="Elements\ElementSetButton.cs" />
+    <Compile Include="Elements\ElementLabelValue.cs" />
+    <Compile Include="Elements\ElementRedToggle.cs" />
+    <Compile Include="Elements\ElementYellowToggle.cs" />
+    <Compile Include="Elements\ElementValue.cs" />
+    <Compile Include="Elements\ElementToggle.cs" />
+    <Compile Include="FormAlarmid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormAlarmid.Designer.cs">
+      <DependentUpon>FormAlarmid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormSeaded.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormSeaded.Designer.cs">
+      <DependentUpon>FormSeaded.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormSMS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormSMS.Designer.cs">
+      <DependentUpon>FormSMS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormGraafikuValik.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormGraafikuValik.Designer.cs">
+      <DependentUpon>FormGraafikuValik.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Leht.cs" />
+    <Compile Include="Menus\MenuAction.cs" />
+    <Compile Include="Menus\MenuKeypad.cs" />
+    <Compile Include="Menus\MenuSlider.cs" />
+    <Compile Include="Menus\MenuText.cs" />
+    <Compile Include="Menus\MenuToggle.cs" />
+    <Compile Include="Menus\MenuValue.cs" />
+    <Compile Include="Menüü.cs" />
+    <Compile Include="MyWebClient.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PLC_FINS.cs" />
+    <Compile Include="PLC_Dummy.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PLC.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Ühik.cs" />
+    <EmbeddedResource Include="ControlAlarmiRida.resx">
+      <DependentUpon>ControlAlarmiRida.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAlarmid.resx">
+      <DependentUpon>FormAlarmid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormSeaded.resx">
+      <DependentUpon>FormSeaded.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormSMS.resx">
+      <DependentUpon>FormSMS.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormGraafikuValik.resx">
+      <DependentUpon>FormGraafikuValik.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="app.manifest">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Puhasti GUI_TemporaryKey.pfx" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\iconfinder_xfce-system-exit_29415.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\iconfinder_Exit_40052.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
